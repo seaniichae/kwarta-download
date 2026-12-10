@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kwarta – download for Android</title>
+<meta name="description" content="Kwarta is a personal and business money tracker for the Philippines. Download the Android app.">
+<meta name="theme-color" content="#0F172A">
+<style>
+:root{--canvas:#0F172A;--card:#1E293B;--line:#334155;--ink:#F8FAFC;--mute:#94A3B8;--brand:#2DD4BF;--brandInk:#0F172A;--cta:#FF7B7B;--ctaInk:#0F172A;--soft:#16403F}
+@media (prefers-color-scheme: light){:root{--canvas:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--ink:#0F172A;--mute:#64748B;--brand:#006D5B;--brandInk:#FFFFFF;--cta:#FF6B6B;--ctaInk:#FFFFFF;--soft:#E3F2EF}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--canvas);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--brand)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{padding:28px 0 8px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.02em}
+.mark{width:36px;height:36px;border-radius:10px;background:var(--brand);color:var(--brandInk);display:grid;place-items:center;font-weight:900}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:center;padding:28px 0 36px}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;letter-spacing:-.03em;margin:0 0 14px}
+.lead{color:var(--mute);font-size:18px;margin:0 0 24px;max-width:34em}
+.dl{display:inline-flex;align-items:center;gap:10px;background:var(--cta);color:var(--ctaInk);text-decoration:none;font-weight:700;font-size:18px;padding:16px 26px;border-radius:14px;box-shadow:0 8px 24px color-mix(in srgb,var(--cta) 35%,transparent)}
+.dl:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.meta{color:var(--mute);font-size:14px;margin-top:12px}
+.phone{justify-self:center;width:min(300px,80vw);border-radius:34px;border:8px solid var(--card);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.phone img{display:block;width:100%}
+section{padding:28px 0}
+h2{font-size:26px;letter-spacing:-.02em;margin:0 0 16px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 16px 16px 64px;position:relative;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--brand);color:var(--brandInk);display:grid;place-items:center;font-weight:800}
+.steps b{display:block}
+.steps span{color:var(--mute)}
+.note{background:var(--soft);border-radius:16px;padding:16px 18px;margin-top:14px}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.shots figure{flex:0 0 min(240px,70vw);margin:0;scroll-snap-align:start}
+.shots img{width:100%;border-radius:22px;border:1px solid var(--line);display:block}
+.shots figcaption{color:var(--mute);font-size:14px;margin-top:8px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.card b{display:block;margin-bottom:4px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--mute);margin:10px 0 0}
+footer{color:var(--mute);font-size:14px;padding:30px 0 50px;border-top:1px solid var(--line);margin-top:20px}
+@media (max-width:720px){.hero{grid-template-columns:minmax(0,1fr)}.phone{order:2}}
+</style>
+</head>
+<body>
+<header class="wrap"><div class="logo"><div class="mark">K</div>Kwarta</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Your money, personal and business, in one app</h1>
+      <p class="lead">Track spending and income, credit cards and their due dates, installments, budgets, bills and receipts. Made for the Philippines, from GCash and Maya to BDO, Metrobank and RCBC.</p>
+      <a class="dl" id="dl" href="https://github.com/seaniichae/kwarta-download/releases/latest/download/Kwarta.apk">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
+        Download for Android
+      </a>
+      <div class="meta" id="meta">Free · Android only · about 110 MB</div>
+    </div>
+    <div class="phone"><img src="img/dashboard.webp" alt="Kwarta dashboard showing net worth, a chart and recent spending" width="540" height="1168"></div>
+  </div>
+
+  <section>
+    <h2>How to install</h2>
+    <ol class="steps">
+      <li><b>Tap “Download for Android” on your phone</b><span>Use Chrome. The file is called Kwarta.apk.</span></li>
+      <li><b>Open the downloaded file</b><span>Tap the download notification, or find it in Files → Downloads.</span></li>
+      <li><b>Allow installing from this source</b><span>If Android asks, tap Settings, turn on “Allow from this source”, then go back.</span></li>
+      <li><b>Tap Install</b><span>If Google Play Protect warns that the app is unrecognised, tap “More details” → “Install anyway”. The warning appears for any app not from the Play Store.</span></li>
+    </ol>
+    <div class="note"><b>Updating?</b> Download again from this page and install over the old version. Your data stays on your phone.</div>
+  </section>
+
+  <section>
+    <h2>A look inside</h2>
+    <div class="shots" tabindex="0" aria-label="Screenshots">
+      <figure><img src="img/dashboard.webp" alt="Dashboard" loading="lazy"><figcaption>Dashboard</figcaption></figure>
+      <figure><img src="img/transactions.webp" alt="Transactions grouped by day" loading="lazy"><figcaption>Transactions</figcaption></figure>
+      <figure><img src="img/installments.webp" alt="Installment tracker" loading="lazy"><figcaption>Installments</figcaption></figure>
+      <figure><img src="img/budget.webp" alt="Budget with category progress" loading="lazy"><figcaption>Budget</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>What it does</h2>
+    <div class="grid">
+      <div class="card"><b>Quick logging</b><p>Type “350 grab lunch #work @gcash” or scan a receipt.</p></div>
+      <div class="card"><b>Credit cards</b><p>Statement and due dates, utilization, cashback, fees and interest.</p></div>
+      <div class="card"><b>Installments</b><p>Card and lender plans (Home Credit, GGives, Atome…) and what’s due each month.</p></div>
+      <div class="card"><b>Plan a purchase</b><p>See the monthly cost, interest and whether you can afford it before you buy.</p></div>
+      <div class="card"><b>Budgets and goals</b><p>Monthly budgets by category, your own categories, and savings goals.</p></div>
+      <div class="card"><b>Personal and business</b><p>Keep them separate, split shared costs, file expense reports and see a PH tax estimate.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <details><summary>Where is my data kept?</summary><p>Only on your phone. Kwarta has no account and no server. Back up from Reports and export whenever you like.</p></details>
+    <details><summary>Does it work on iPhone?</summary><p>No, it is Android only for now.</p></details>
+    <details><summary>How do I get my bank transactions in?</summary><p>Share bank or GCash text messages into Kwarta from your Messages app, import a CSV statement, or let Claude read statement screenshots.</p></details>
+    <details><summary>What is the Anthropic API key in Settings?</summary><p>It is optional. Adding your own key turns on receipt scanning and automatic reading of statements, billed to your own Anthropic account. Everything else works without it.</p></details>
+  </section>
+</main>
+
+<footer class="wrap">Kwarta · Not affiliated with any bank or e-wallet. Estimates and bank information are for planning only.</footer>
+
+<script>
+{
+  // Show the latest version and its size; the button always points to the newest file anyway.
+  fetch('https://api.github.com/repos/seaniichae/kwarta-download/releases/latest').then(r => r.ok ? r.json() : null).then(j => {
+    if (!j) return;
+    const a = (j.assets || []).find(x => x.name === 'Kwarta.apk');
+    const d = new Date(j.published_at).toLocaleDateString('en-PH', { year: 'numeric', month: 'long', day: 'numeric' });
+    document.getElementById('meta').textContent = `Free · Android only · ${a ? Math.round(a.size / 1048576) + ' MB' : ''} · ${j.name || j.tag_name}, ${d}`;
+  }).catch(() => {});
+}
+</script>
+</body>
+</html>
