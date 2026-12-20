@@ -4,8 +4,8 @@
 <link rel="icon" href="img/icon.png">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stash – download for Android</title>
-<meta name="description" content="Stash is a personal and business money tracker for the Philippines. Download the Android app.">
+<title>Stash Box – download for Android</title>
+<meta name="description" content="Stash Box is a friendly personal and business money tracker for Android, in 55 countries and 5 languages.">
 <meta name="theme-color" content="#0F172A">
 <style>
 :root{--canvas:#0F172A;--card:#1E293B;--line:#334155;--ink:#F8FAFC;--mute:#94A3B8;--brand:#2DD4BF;--brandInk:#0F172A;--cta:#FF7B7B;--ctaInk:#0F172A;--soft:#16403F}
@@ -51,26 +51,26 @@ footer{color:var(--mute);font-size:14px;padding:30px 0 50px;border-top:1px solid
 </style>
 </head>
 <body>
-<header class="wrap"><div class="logo"><img src="img/icon.png" alt="" width="40" height="40" style="border-radius:11px;display:block">Stash</div></header>
+<header class="wrap"><div class="logo"><img src="img/icon.png" alt="" width="40" height="40" style="border-radius:11px;display:block">Stash Box</div></header>
 
 <main class="wrap">
   <div class="hero">
     <div>
       <h1>Your money, personal and business, in one app</h1>
-      <p class="lead">Track spending and income, credit cards and their due dates, installments, budgets, bills and receipts. Made for the Philippines, from GCash and Maya to BDO, Metrobank and RCBC.</p>
-      <a class="dl" id="dl" href="https://github.com/seaniichae/kwarta-download/releases/latest/download/Stash.apk">
+      <p class="lead">Track spending and income, credit cards and their due dates, installments, budgets, bills and receipts. Works in 55 countries and in English, Spanish, Portuguese, Indonesian and Filipino. Free, private, and it stays on your phone.</p>
+      <a class="dl" id="dl" href="https://github.com/seaniichae/kwarta-download/releases/latest/download/StashBox.apk">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
         Download for Android
       </a>
       <div class="meta" id="meta">Free · Android only · about 110 MB</div>
     </div>
-    <div class="phone"><img src="img/dashboard.webp" alt="Stash dashboard showing net worth, a chart and recent spending" width="540" height="1168"></div>
+    <div class="phone"><img src="img/dashboard.webp" alt="Stash Box dashboard showing net worth, a chart and recent spending" width="540" height="1168"></div>
   </div>
 
   <section>
     <h2>How to install</h2>
     <ol class="steps">
-      <li><b>Tap “Download for Android” on your phone</b><span>Use Chrome. The file is called Stash.apk.</span></li>
+      <li><b>Tap “Download for Android” on your phone</b><span>Use Chrome. The file is called StashBox.apk.</span></li>
       <li><b>Open the downloaded file</b><span>Tap the download notification, or find it in Files → Downloads.</span></li>
       <li><b>Allow installing from this source</b><span>If Android asks, tap Settings, turn on “Allow from this source”, then go back.</span></li>
       <li><b>Tap Install</b><span>If Google Play Protect warns that the app is unrecognised, tap “More details” → “Install anyway”. The warning appears for any app not from the Play Store.</span></li>
@@ -102,21 +102,21 @@ footer{color:var(--mute);font-size:14px;padding:30px 0 50px;border-top:1px solid
 
   <section>
     <h2>Questions</h2>
-    <details><summary>Where is my data kept?</summary><p>Only on your phone. Stash has no account and no server. Back up from Reports and export whenever you like.</p></details>
+    <details><summary>Where is my data kept?</summary><p>Only on your phone. Stash Box has no account and no server. Back up from Reports and export whenever you like.</p></details>
     <details><summary>Does it work on iPhone?</summary><p>No, it is Android only for now.</p></details>
-    <details><summary>How do I get my bank transactions in?</summary><p>Share bank or GCash text messages into Stash from your Messages app, import a CSV statement, or let Claude read statement screenshots.</p></details>
+    <details><summary>How do I get my bank transactions in?</summary><p>Share bank or e-wallet text messages into Stash Box from your Messages app, import a CSV statement, or let Claude read statement screenshots.</p></details>
     <details><summary>What is the Anthropic API key in Settings?</summary><p>It is optional. Adding your own key turns on receipt scanning and automatic reading of statements, billed to your own Anthropic account. Everything else works without it.</p></details>
   </section>
 </main>
 
-<footer class="wrap">Stash · Not affiliated with any bank or e-wallet. Estimates and bank information are for planning only.</footer>
+<footer class="wrap">Stash Box · Not affiliated with any bank or e-wallet. Estimates are for planning only.</footer>
 
 <script>
 {
   // Show the latest version and its size; the button always points to the newest file anyway.
   fetch('https://api.github.com/repos/seaniichae/kwarta-download/releases/latest').then(r => r.ok ? r.json() : null).then(j => {
     if (!j) return;
-    const a = (j.assets || []).find(x => x.name === 'Stash.apk');
+    const a = (j.assets || []).find(x => x.name === 'StashBox.apk');
     const d = new Date(j.published_at).toLocaleDateString('en-PH', { year: 'numeric', month: 'long', day: 'numeric' });
     document.getElementById('meta').textContent = `Free · Android only · ${a ? Math.round(a.size / 1048576) + ' MB' : ''} · ${j.name || j.tag_name}, ${d}`;
   }).catch(() => {});
